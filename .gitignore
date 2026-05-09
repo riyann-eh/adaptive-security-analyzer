@@ -2,6 +2,8 @@ node_modules/
 .DS_Store
 .env
 database.db
+database.db-wal
+database.db-shm
 *.log
 
 # Ignore testing folder
