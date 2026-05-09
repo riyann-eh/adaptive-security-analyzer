@@ -1,0 +1,19 @@
+node_modules/
+.DS_Store
+.env
+database.db
+*.log
+
+# Ignore testing folder
+tests/
+
+# Ignore project reports and reviews
+PROJECT_REPORT_PART1.md
+PROJECT_REPORT_PART2.md
+PROJECT_REPORT_PART3.md
+MANUAL_STRESS_TEST_REPORT.md
+engine_overhaul_validation_report.md
+test_review_chatgpt.txt
+
+# Ignore screenshots
+*.png
